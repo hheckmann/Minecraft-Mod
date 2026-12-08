@@ -1,6 +1,7 @@
 # Fat Cats
 
 WIP - fat cats mod, possible crazy dog mod as well
+Its finals season, I’m tired
 
 ## Setup
 
