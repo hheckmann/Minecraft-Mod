@@ -1,6 +1,6 @@
 # Fat Cats
 
-WIP - fat cats mod, possible crazy dog mod as well
+WIP - fat cats mod, possible crazy dog mod as well, on pause
 
 
 ## Setup
